@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-05-26T14:51
-updated: 2026-08-06T15:36
+updated: 2026-12-17T17:23
 ---
 [GitHub - GitAlias/gitalias: Git alias commands for faster easier version control](https://github.com/GitAlias/gitalias)
 [GitHub - initialcommit-com/git-sim: Visually simulate Git operations in your own repos with a single terminal command.](https://github.com/initialcommit-com/git-sim)
@@ -24,7 +24,7 @@ git diff <commit>^!
 git ls-tree --name-only -r <commitHash>
 git ls-tree --name-only 9dea936:"Tài nguyên hỗ trợ/Công việc thời vụ kiếm tiền nhanh"
 ```
-- Bỏ `-r` để không recurse 
+- `-r` dùng để recurse 
 
 ## Đọc nội dung một file trong một commit cũ
 ```
@@ -56,7 +56,7 @@ $url = gh repo view $repo --json url --jq '.url'
 git remote add origin $url 
 git push -u origin main
 ```
-[Mẹo dùng Git với Obsidian](../../../%E2%9A%92%EF%B8%8FNhu%20c%E1%BA%A7u%20c%C3%B4ng%20vi%E1%BB%87c/Qu%E1%BA%A3n%20l%C3%BD%20ki%E1%BA%BFn%20th%E1%BB%A9c/Obsidian/M%E1%BA%B9o%20d%C3%B9ng%20Git%20v%E1%BB%9Bi%20Obsidian.md)
+[Mẹo dùng Git với Obsidian](../../../%F0%9F%93%8ENhu%20c%E1%BA%A7u%20c%C3%B4ng%20ngh%E1%BB%87/Qu%E1%BA%A3n%20l%C3%BD%20ki%E1%BA%BFn%20th%E1%BB%A9c/Obsidian/M%E1%BA%B9o%20d%C3%B9ng%20Git%20v%E1%BB%9Bi%20Obsidian.md)
 Xem thêm:: [Các lỗi Git thường gặp](./C%C3%A1c%20l%E1%BB%97i%20Git%20th%C6%B0%E1%BB%9Dng%20g%E1%BA%B7p.md), [Git tag](./T%C3%A1ch,%20g%E1%BB%99p,%20chuy%E1%BB%83n%20nh%C3%A1nh/Git%20tag.md)
 Xem thêm:: [GitHub - git-tips/tips: Most commonly used git tips and tricks.](https://github.com/git-tips/tips?tab=readme-ov-file#readme)
 
@@ -73,3 +73,9 @@ git config --global core.safecrlf false
 //`autocrlf` is to control whether transform line endings when `add`/`checkout`, while `safecrlf` is to control whether warn users when doing such transformations.
 git pull origin branchname --allow-unrelated-histories
 git config --global alias.add-commit '!git add -A && git commit'
+
+
+```
+git tag -d <tag-name>
+
+```
