@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-10-30T14:29
-updated: 2026-08-23T12:54
+updated: 2026-12-18T13:46
 ---
 [PowerShell là một ngôn ngữ shell](./PowerShell%20l%C3%A0%20m%E1%BB%99t%20ng%C3%B4n%20ng%E1%BB%AF%20shell.md). [Shell là cái vỏ bảo vệ nhân của hệ điều hành](../Shell%20l%C3%A0%20c%C3%A1i%20v%E1%BB%8F%20b%E1%BA%A3o%20v%E1%BB%87%20nh%C3%A2n%20c%E1%BB%A7a%20h%E1%BB%87%20%C4%91i%E1%BB%81u%20h%C3%A0nh.md)
 [Các ký tự đặc biệt trong các ngôn ngữ khác nhau](../../../../%E2%9C%8D%EF%B8%8FL%E1%BA%ADp%20tr%C3%ACnh/Ng%C3%B4n%20ng%E1%BB%AF%20l%E1%BA%ADp%20tr%C3%ACnh/C%C3%A1c%20k%C3%BD%20t%E1%BB%B1%20%C4%91%E1%BA%B7c%20bi%E1%BB%87t%20trong%20c%C3%A1c%20ng%C3%B4n%20ng%E1%BB%AF%20kh%C3%A1c%20nhau.md)
@@ -62,9 +62,9 @@ Get-ChildItem .gitignore -recurse | ForEach-Object {
     Add-Content $_ .obsidian/plugins/obsidian-mkdocs-publisher/logs.txt
 }
 ```
-## Xoá tất cả desktop.ini 
+## Xoá tất cả tệp với một tên nào đó
 ```PowerShell
-Get-ChildItem -Force -Recurse -File -Filter "desktop.ini" | Remove-Item -force
+Get-ChildItem -Force -Recurse -File -Filter "*orig" | Remove-Item -force
 ```
 ## Tắt giới hạn số ký tự tối đa cho đường dẫn
 ```PowerShell
