@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-10-30T14:29
-updated: 2026-08-06T15:36
+updated: 2026-11-07T13:17
 ---
 Nguồn:: [Pandoc - Pandoc filters](https://pandoc.org/filters.html)
 
