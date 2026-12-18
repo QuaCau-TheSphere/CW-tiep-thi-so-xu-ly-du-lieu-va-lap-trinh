@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-10-30T14:29
-updated: 2026-08-06T15:36
+updated: 2026-11-10T22:59
 ---
 WinMerge includes most of the familiar shortcut keys commonly used in other Windows applications.
 
